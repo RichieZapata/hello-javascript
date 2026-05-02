@@ -34,3 +34,7 @@ console.log(5 * 2)
 console.log(5 / 2)
 console.log(5 % 2)
 console.log(5 ** 2)
+
+console.log("Mi nombre es Ricardo")
+console.log("Estoy aprendiendo Node con Git")
+console.log(10+10)
